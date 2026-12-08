@@ -5,7 +5,7 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10.5pt]{article}
 
 \usepackage[T1]{fontenc}
 \usepackage[sfdefault]{roboto}
@@ -22,14 +22,14 @@
 \input{glyphtounicode}
 
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Margins (Tightened top/bottom for crisp 1-page fit)
-\usepackage[top=0.35in, bottom=0.35in, left=0.35in, right=0.35in]{geometry}
-\linespread{1.05}
+% Calibrated ATS-safe margins (0.45in L/R, 0.44in T/B) for balanced 1-page fill
+\usepackage[top=0.44in, bottom=0.44in, left=0.45in, right=0.45in]{geometry}
+\linespread{1.06}
 
 \urlstyle{same}
 
@@ -37,41 +37,41 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Section headers
+% Section headers: symmetrical spacing above and below rule
 \titleformat{\section}{
-  \vspace{-5pt}\scshape\raggedright\large\bfseries
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
-% Bullet items
+% Bullet items: uniform inter-bullet gap
 \newcommand{\resumeItem}[1]{
-\item\small{#1 \vspace{-2pt}}
+\item\small{#1 \vspace{-1.5pt}}
 }
 
 % Subheadings (Company/Project title + Date/Location)
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}
+  \vspace{0pt}
 \item
   \begin{tabular*}{0.975\textwidth}[t]{l@{\extracolsep{\fill}}r}
     \textbf{#1} & #2 \\
     \textit{\small#3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-6pt}
+  \end{tabular*}\vspace{-5pt}
 }
 
 % Outer list (between jobs/projects)
 \newcommand{\resumeSubHeadingListStart}{
-  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]
+  \begin{itemize}[leftmargin=0.14in, label={}, itemsep=1pt, topsep=1pt]
     }
     \newcommand{\resumeSubHeadingListEnd}{
-  \end{itemize}\vspace{-6pt}
+  \end{itemize}\vspace{-4pt}
 }
 
 % Inner bullet list (within a job/project)
 \newcommand{\resumeItemListStart}{
-  \begin{itemize}[label=$\bullet$, leftmargin=0.18in, itemsep=0pt,
+  \begin{itemize}[label=$\bullet$, leftmargin=0.17in, itemsep=0pt,
       parsep=1pt, topsep=1pt]
     }
     \newcommand{\resumeItemListEnd}{
-  \end{itemize}\vspace{-4pt}
+  \end{itemize}\vspace{-3pt}
 }
 
 %-------------------------------------------
@@ -82,7 +82,7 @@
 %----------HEADING----------
 \begin{center}
   \textbf{\Huge \scshape Ziad Aboughaleb} \\
-  \vspace{1pt}
+  \vspace{2pt}
   \small Cairo, Egypt
   $|$
   +20 150 888 7499
@@ -93,7 +93,7 @@
   $|$
   \href{https://github.com/ziad-aboughaleb}{\underline{github.com/ziad-aboughaleb}}
 \end{center}
-\vspace{-10pt}
+\vspace{-9pt}
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -133,17 +133,17 @@ scoring \textbf{98.92\%}, \textbf{98.78\%}, and \textbf{98.85\%} respectively}
   \href{https://e-commerce-api-blond-eta.vercel.app/api/v1/docs}{\underline{API
 Docs}}}{Remote}
 \resumeItemListStart
-\resumeItem{Delivered a production e-commerce REST API spanning
+\resumeItem{Delivered a containerized e-commerce REST API spanning
   \textbf{50+ documented endpoints} for a \textbf{6-person team} by
-  architecting modular controllers and schemas with \textbf{Node.js,
-Express.js, and MongoDB}.}
-\resumeItem{Protected user sessions across all authenticated
-  endpoints with zero unauthorized access regressions by building a
-  multi-layered auth flow with \textbf{JWTs, HTTP-only cookies, and
-Brevo OTP verification}.}
-\resumeItem{Cut catalog read latency and reduced repetitive MongoDB
-  query load on high-traffic endpoints by integrating \textbf{Redis
-caching}, request rate limiting, and response compression.}
+  architecting modular controllers, validation middleware, and
+\textbf{Docker} setups with \textbf{Node.js, Express.js, and MongoDB}.}
+\resumeItem{Protected user sessions across all authenticated routes
+  with zero unauthorized access regressions by building a multi-layered
+auth flow with \textbf{JWTs, HTTP-only cookies, and Brevo OTP verification}.}
+\resumeItem{Cut catalog read latency and repetitive MongoDB query
+  load on high-traffic endpoints by building custom \textbf{Redis
+  caching} and cache-invalidation middleware, rate limiting, and
+response compression.}
 \resumeItem{Enabled multi-currency checkout across \textbf{3 payment
   gateways} (Stripe, PayPal, Paymob) with automated order fulfillment
 by integrating signed webhooks and \textbf{Cloudinary} media storage.}
@@ -157,9 +157,9 @@ by integrating signed webhooks and \textbf{Cloudinary} media storage.}
   \href{https://e-commerce-store-mu-eight.vercel.app/}{\underline{Live
 Demo}}}{Remote}
 \resumeItemListStart
-\resumeItem{Eliminated duplicate UI and API boilerplate across an
-  \textbf{11-person team} by architecting a \textbf{Turborepo monorepo}
-(2 apps, 4 shared npm workspaces) with React, Vite, and Tailwind CSS.}
+\resumeItem{Eliminated duplicate UI and API client boilerplate across
+  an \textbf{11-person team} by architecting a \textbf{Turborepo
+monorepo} (2 apps, 4 shared npm workspaces) with React, Vite, and Tailwind CSS.}
 \resumeItem{Supported end-to-end checkout and real-time product
   discovery across \textbf{6+ storefront flows} (cart, wishlist,
   filtering) by integrating Stripe and caching server state via
@@ -184,8 +184,8 @@ systemd}}{\href{https://github.com/ziad-aboughaleb/node-benchmark-api}{\underlin
 \resumeItemListStart
 \resumeItem{Scaled read throughput \textbf{19.9$\times$ (3,527 to
   70,269 req/s)} and cut P95 latency \textbf{81.8\% (to 27.54 ms)}
-  under 2,500 VUs in a 4-CPU / 8 GB cgroup by combining
-  \textbf{4-worker \texttt{node:cluster}}, pre-serialized LRU
+  under 2,500 VUs in a \texttt{systemd-run} \textbf{4-CPU / 8 GB
+  cgroup} via \textbf{4-worker \texttt{node:cluster}}, LRU
 \texttt{Buffer} caching, and chunked JSON streaming.}
 \resumeItem{Boosted write throughput \textbf{48.2$\times$ (240 to
   11,578 req/s)} and cut mixed-workload P95 latency \textbf{99.7\% (451
@@ -202,16 +202,17 @@ micro-batching}, SQLite WAL/mmap tuning, and passive checkpoints.}
 {\emph{Python, Pydantic, LLMs (Gemini/OpenAI), Telegram API, GitHub
 Actions}}{\href{https://github.com/ziad-aboughaleb/job-hunter}{\underline{GitHub}}}
 \resumeItemListStart
-\resumeItem{Aggregated \textbf{nearly 20,000 ATS job postings daily}
-  by engineering a concurrent \textbf{Python CLI package} that bypasses
-WAFs by querying underlying ATS APIs directly.}
-\resumeItem{Achieved \textbf{100\% precision} in filtering
-  unqualified roles (eliminating manual review of false positives) by
-  enforcing strict \textbf{Pydantic JSON schemas} and custom rubrics on
-OpenAI/Gemini.}
+\resumeItem{Aggregated \textbf{nearly 20,000 ATS postings daily}
+  across \textbf{9+ platforms} (Greenhouse, Lever, Ashby, Workable,
+  Personio) by engineering a concurrent \textbf{Python CLI package}
+querying underlying ATS APIs directly.}
+\resumeItem{Eliminated manual review of unqualified roles by
+  enforcing strict \textbf{Pydantic JSON schemas} and deterministic
+scoring rubrics across OpenAI and Gemini models.}
 \resumeItem{Saved \textbf{15+ hours/week} on manual job searching by
-  designing a zero-database pipeline that dispatches real-time
-\textbf{Telegram alerts} via GitHub Actions.}
+  designing a serverless, Git-backed pipeline with automated
+  \textbf{PyPI releases}, scheduled state pruning, and \textbf{Telegram
+alerts} via GitHub Actions.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -219,24 +220,22 @@ OpenAI/Gemini.}
 %-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
 
-\begin{itemize}[leftmargin=0.15in, label={}]
-    \small{
-    \item{
-        \textbf{Languages}{: HTML, CSS, JavaScript, TypeScript, Python} \\
-        \textbf{Front-End}{: React, Next.js, Vite, Tailwind CSS,
-        Redux Toolkit, RTK Query, TanStack Query/Form} \\
-        \textbf{Back-End}{: Node.js (HTTP, Cluster, Streams),
-        Express.js, SQLite, MongoDB, Mongoose, REST APIs, JWT, Redis} \\
-        \textbf{CS Foundations}{: Data Structures \& Algorithms,
-        Computer Networks, Digital Logic} \\
-        \textbf{Tools \& Testing}{: Git, GitHub, GitHub Actions, k6,
-          Vitest, npm Workspaces, Docker, Nix/NixOS, Unix/Linux,
-        Turborepo, Vercel} \\
-        \textbf{Integrations}{: LLM APIs (OpenAI/Gemini), Telegram
-        API, Stripe, PayPal, Cloudinary, EmailJS} \\
-        \textbf{Familiar With}{: Nest.js, PostgreSQL, Prisma,
-        GraphQL, WebSockets, CI/CD}
-    }}
+\begin{itemize}[leftmargin=0.14in, label={}, itemsep=1.5pt,
+    parsep=0pt, topsep=1pt]
+    \small
+  \item \textbf{Languages}{: HTML, CSS, JavaScript, TypeScript, Python}
+  \item \textbf{Front-End}{: React, Next.js, Vite, Tailwind CSS,
+    Redux Toolkit, RTK Query, TanStack Query/Form, Recharts}
+  \item \textbf{Back-End}{: Node.js (HTTP, Cluster, Streams),
+      Express.js, Nest.js, SQLite, MongoDB, PostgreSQL, Prisma,
+    Mongoose, REST APIs, GraphQL, WebSockets, JWT, Redis}
+  \item \textbf{CS Foundations}{: Data Structures \& Algorithms,
+    Computer Networks, Digital Logic}
+  \item \textbf{Tools \& Cloud}{: Git, GitHub, GitHub Actions, CI/CD,
+      Docker, k6, Vitest, npm Workspaces, Turborepo, Nix/NixOS,
+    Unix/Linux, Vercel}
+  \item \textbf{Integrations}{: LLM APIs (OpenAI/Gemini), Telegram
+    API, Stripe, PayPal, Paymob, Cloudinary, Brevo, EmailJS}
 \end{itemize}
 
 %-------------------------------------------
