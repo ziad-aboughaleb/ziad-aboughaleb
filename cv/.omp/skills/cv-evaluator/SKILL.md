@@ -6,6 +6,7 @@ description: Audit, score, and stress-test a resume or CV (LaTeX, PDF, or text) 
 # CV Evaluator
 
 ## Objective
+
 Conduct a rigorous, zero-fluff diagnostic audit of a candidate's CV against modern ATS parsing rules, 6-second recruiter eye-tracking patterns, and senior engineering hiring standards. Do **not** rewrite the CV unless explicitly asked—diagnose, score, and prescribe surgical fixes.
 
 ---
@@ -21,8 +22,8 @@ Score the CV transparently across five weighted pillars before giving line-by-li
 
 2. **Bullet Rigor & XYZ Compliance (25 pts)**
    - Does every bullet strictly satisfy **Accomplished [X] as measured by [Y], by doing [Z]**?
-   - Flag any passive/duty-driven bullets (*"Worked on..."*, *"Responsible for..."*, *"Helped with..."*).
-   - Flag unsubstantiated buzzwords (*"scalable"*, *"robust"*, *"production-ready"*) that lack concrete architectural or numerical backing.
+   - Flag any passive/duty-driven bullets (_"Worked on..."_, _"Responsible for..."_, _"Helped with..."_).
+   - Flag unsubstantiated buzzwords (_"scalable"_, _"robust"_, _"production-ready"_) that lack concrete architectural or numerical backing.
 
 3. **ATS Parsability & Technical Hygiene (20 pts)**
    - Check for parser traps: multi-column tables, missing `\pdfgentounicode=1` in LaTeX, ambiguous dates (e.g., missing graduation year), inconsistent en-dashes (`--`), or clutter like irrelevant framework version numbers.
@@ -44,13 +45,17 @@ Score the CV transparently across five weighted pillars before giving line-by-li
 Structure every audit using these exact sections:
 
 ### 1. Scorecard & Verdict
+
 - Display a markdown table with scores for each of the 5 pillars + **Total Score (/100)** and a 1-sentence **Recruiter Pass/Reject Verdict**.
 
 ### 2. Top 3 High-Leverage Fixes
+
 - Rank the 3 changes that will produce the biggest immediate jump in interview conversion.
 
 ### 3. Bullet-by-Bullet Redline Audit
-- Quote weak or sub-optimal bullets verbatim, diagnose the exact flaw (e.g., *Missing Y metric*, *Buried impact*, *Orphan line*, *Passive verb*), and provide a sharper XYZ replacement.
+
+- Quote weak or sub-optimal bullets verbatim, diagnose the exact flaw (e.g., _Missing Y metric_, _Buried impact_, _Orphan line_, _Passive verb_), and provide a sharper XYZ replacement.
 
 ### 4. ATS & Keyword Gap Check
+
 - List formatting/LaTeX parser issues and (if a JD was supplied) missing keywords categorized into **Must-Add** vs. **Nice-to-Have**.

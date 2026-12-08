@@ -6,6 +6,7 @@ description: Draft, rewrite, and tailor ATS-optimized, recruiter-hooking single-
 # CV Builder
 
 ## Objective
+
 Engineer a single-page, ATS-parseable, high-signal technical resume tailored to the target role that hooks technical recruiters within a 6-second scan while maintaining 100% factual alignment with the candidate's real work.
 
 ---
@@ -20,8 +21,8 @@ Engineer a single-page, ATS-parseable, high-signal technical resume tailored to 
      - Use standard margins (`0.5"–0.65"`) and `10–11pt` body font.
      - Never leak raw math delimiters (e.g., `$96/100$`) into plain text.
    - **Section Order:**
-     - *Student / Early-Career (<2 yrs):* `Header` → `Education` → `Experience` → `Projects` → `Technical Skills`
-     - *Mid / Senior (2+ yrs):* `Header` → `Experience` → `Technical Skills` → `Projects` → `Education`
+     - _Student / Early-Career (<2 yrs):_ `Header` → `Education` → `Experience` → `Projects` → `Technical Skills`
+     - _Mid / Senior (2+ yrs):_ `Header` → `Experience` → `Technical Skills` → `Projects` → `Education`
 
 2. **Header & Metadata Hygiene**
    - Include only: **Full Name**, **City, Country**, **Phone**, **Email**, **LinkedIn**, **GitHub** (and **Portfolio** only if explicitly requested).
@@ -34,7 +35,7 @@ Engineer a single-page, ATS-parseable, high-signal technical resume tailored to 
      > **"Accomplished [X] as measured by [Y], by doing [Z]."**
    - **Front-Load the Hook:** Place the most compelling outcome and bolded metric (`\textbf{...}`) in the first 8–12 words so a skimming recruiter sees impact before implementation.
    - **Bold Strategic Anchors:** Bold key metrics and core technologies (max 2–3 bold spans per bullet so bolding guides the eye rather than creating visual noise).
-   - **Verb Diversity:** Start every bullet with a sharp, past-tense engineering verb (*Engineered, Architected, Automated, Accelerated, Reduced, Secured, Centralized, Rendered*). Never repeat the same starting verb within a section.
+   - **Verb Diversity:** Start every bullet with a sharp, past-tense engineering verb (_Engineered, Architected, Automated, Accelerated, Reduced, Secured, Centralized, Rendered_). Never repeat the same starting verb within a section.
    - **Metric Dominance:** Quantify scale, speed, volume, team size, endpoints, daily throughput, or time saved on every bullet where supported by facts. Never strip valid metrics.
 
 4. **JD Tailoring & Keyword Mirroring**
@@ -50,5 +51,6 @@ Engineer a single-page, ATS-parseable, high-signal technical resume tailored to 
 ---
 
 ## Execution Output
+
 1. Output the complete, ready-to-compile/copy CV (`.tex` or Markdown).
 2. Follow with a concise **Changelog** highlighting the keywords targeted, XYZ structural upgrades, and line-wrap/ATS fixes applied.

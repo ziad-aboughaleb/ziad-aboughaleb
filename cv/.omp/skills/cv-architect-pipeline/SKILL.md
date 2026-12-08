@@ -6,6 +6,7 @@ description: Orchestrate an automated build-and-audit CV pipeline by delegating 
 # CV Architect Pipeline
 
 ## Objective
+
 Run a closed-loop adversarial refinement cycle using the `cv-writer` and `cv-critic` subagents until `cv.tex` compiles to **1 page** and scores **>= 92/100**.
 
 ## Orchestration Loop (Max 3 Iterations)
