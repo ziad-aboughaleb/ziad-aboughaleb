@@ -30,8 +30,8 @@
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.6in}
 \addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-.7in}
-\addtolength{\textheight}{1.4in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.5in}
 
 \urlstyle{same}
 
@@ -41,7 +41,7 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
+  \vspace{-5pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 % Ensure that generated PDF is machine readable/ATS parsable
@@ -177,6 +177,29 @@ data visualization.}
 \resumeSubHeadingListStart
 
 \resumeSubheading
+{\textbf{High-Throughput Node.js REST API \& Benchmark Suite}}{Dec 2026}
+{\emph{Node.js (Cluster, Streams), SQLite (WAL), find-my-way, bcrypt,
+    k6,
+systemd}}{\href{https://github.com/ziad-aboughaleb/node-benchmark-api}{\underline{GitHub}}}
+\resumeItemListStart
+\resumeItem{Scaled read throughput by \textbf{19.9$\times$ (3,527 to
+  70,269 req/s)} and cut P95 latency by \textbf{81.8\% (to 27.54 ms)}
+  under 2,500 VUs within a \textbf{4-CPU / 8 GB RAM} cgroup by
+  combining \textbf{4-worker \texttt{node:cluster}} horizontal scaling,
+  pre-serialized \textbf{LRU \texttt{Buffer} caching}, and chunked JSON
+streaming.}
+\resumeItem{Boosted write throughput by \textbf{48.2$\times$ (240 to
+  11,578 req/s)} and slashed mixed-workload P95 latency by
+  \textbf{99.7\% (451 ms to 1.52 ms)} by engineering
+  \textbf{\texttt{setImmediate} transaction micro-batching}, SQLite
+\textbf{WAL/mmap} tuning, and non-blocking passive checkpoints.}
+\resumeItem{Increased CPU-bound registration throughput by
+  \textbf{10.2$\times$ (20 to 209 req/s)} while cutting P95 latency by
+  \textbf{57.5\%} by adding indexed pre-hash email checks and a
+\textbf{503 \texttt{Retry-After} circuit breaker}.}
+\resumeItemListEnd
+
+\resumeSubheading
 {\textbf{AI-Powered Job Hunter Pipeline} (Published PyPI CLI)}{Oct 2026}
 {\emph{Python, Pydantic, LLMs (Gemini/OpenAI), Telegram API, GitHub
 Actions}}{\href{https://github.com/ziad-aboughaleb/job-hunter}{\underline{GitHub}}}
@@ -220,12 +243,13 @@ global state utilizing \textbf{Redux Toolkit} and \textbf{redux-persist}.}
         \textbf{Languages}{: HTML, CSS, JavaScript, TypeScript, Python} \\
         \textbf{Front-End}{: React, Next.js, Vite, Tailwind CSS,
         Redux Toolkit, RTK Query, TanStack Query/Form} \\
-        \textbf{Back-End}{: Node.js, Express.js, MongoDB, Mongoose,
-        REST APIs, JWT, Redis} \\
+        \textbf{Back-End}{: Node.js (HTTP, Cluster, Streams),
+        Express.js, SQLite, MongoDB, Mongoose, REST APIs, JWT, Redis} \\
         \textbf{CS Foundations}{: Data Structures \& Algorithms,
         Computer Networks, Digital Logic} \\
-        \textbf{Tools}{: Git, GitHub, GitHub Actions, npm Workspaces,
-        Docker, Nix/NixOS, Unix/Linux, Turborepo, Vercel, Vitest} \\
+        \textbf{Tools \& Testing}{: Git, GitHub, GitHub Actions, k6,
+          Vitest, npm Workspaces, Docker, Nix/NixOS, Unix/Linux,
+        Turborepo, Vercel} \\
         \textbf{Integrations}{: LLM APIs (OpenAI/Gemini), Telegram
         API, Stripe, PayPal, Cloudinary, EmailJS} \\
         \textbf{Familiar With}{: Nest.js, PostgreSQL, Prisma,
