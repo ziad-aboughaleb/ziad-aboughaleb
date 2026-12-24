@@ -137,9 +137,9 @@ Docs}}}{Remote}
   \textbf{50+ documented endpoints} for a \textbf{6-person team} by
   architecting modular controllers, validation middleware, and
 \textbf{Docker} setups with \textbf{Node.js, Express.js, and MongoDB}.}
-\resumeItem{Protected user sessions across all authenticated routes
-  with zero unauthorized access regressions by building a multi-layered
-auth flow with \textbf{JWTs, HTTP-only cookies, and Brevo OTP verification}.}
+\resumeItem{Secured user sessions across all authenticated routes by
+  implementing a multi-layered auth flow with \textbf{JWTs, HTTP-only
+  cookies, and Brevo OTP verification}.}
 \resumeItem{Cut catalog read latency and repetitive MongoDB query
   load on high-traffic endpoints by building custom \textbf{Redis
   caching} and cache-invalidation middleware, rate limiting, and
@@ -185,9 +185,8 @@ systemd}}{\href{https://github.com/ziad-aboughaleb/node-benchmark-api}{\underlin
 \resumeItemListStart
 \resumeItem{Scaled read throughput \textbf{19.9$\times$ (3,527 to
   70,269 req/s)} and cut P95 latency \textbf{81.8\% (to 27.54 ms)}
-  under 2,500 VUs in a \texttt{systemd-run} \textbf{4-CPU / 8 GB
-  cgroup} via \textbf{4-worker \texttt{node:cluster}}, LRU
-\texttt{Buffer} caching, and chunked JSON streaming.}
+  under 2,500 VUs (4-CPU, 8 GB) using \textbf{4-worker
+  \texttt{node:cluster}}, LRU \texttt{Buffer} caching, and streaming.}
 \resumeItem{Boosted write throughput \textbf{48.2$\times$ (240 to
   11,578 req/s)} and cut mixed-workload P95 latency \textbf{99.7\% (451
   to 1.52 ms)} via \textbf{\texttt{setImmediate} transaction
@@ -207,9 +206,9 @@ Actions}}{\href{https://github.com/ziad-aboughaleb/job-hunter}{\underline{GitHub
   across \textbf{9+ platforms} (Greenhouse, Lever, Ashby, Workable,
   Personio) by engineering a concurrent \textbf{Python CLI package}
 querying underlying ATS APIs directly.}
-\resumeItem{Eliminated manual review of unqualified roles by
-  enforcing strict \textbf{Pydantic JSON schemas} and deterministic
-scoring rubrics across OpenAI and Gemini models.}
+\resumeItem{Automated role screening by enforcing strict
+  \textbf{Pydantic JSON schemas} and deterministic scoring rubrics
+  across OpenAI and Gemini models.}
 \resumeItem{Saved \textbf{15+ hours/week} on manual job searching by
   designing a serverless, Git-backed pipeline with automated
   \textbf{PyPI releases}, scheduled state pruning, and \textbf{Telegram
